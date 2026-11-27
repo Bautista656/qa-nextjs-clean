@@ -1,3 +1,4 @@
+import './this-file-does-not-exist'
 // The instance's URL, written into the page when it is built: NEXT_PUBLIC_ variables
 // reach the browser, so nothing secret ever goes in one.
 const apiUrl = process.env.NEXT_PUBLIC_API_URL
